@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tail:*)",
+      "Bash(cd:*)",
+      "Bash(grep:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(echo port free:*)",
+      "Bash(cd /c/Users/hirot/Documents/income-task-mvp2 && npm run dev -- -p 4000 2>&1)",
+      "Bash(netstat:*)",
+      "Bash(curl:*)",
+      "Bash(cd /c/Users/hirot/Documents/income-task-mvp2 && npx tsc --noEmit 2>&1)",
+      "Bash(echo OK: no TS errors:*)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
